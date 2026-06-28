@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Registration Form</title>
+    <style>
+     
+        *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#4b0082,#7b2cbf,#9d4edd);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:700px;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+}
+
+h1{
+    color:#4b0082;
+    margin-bottom:10px;
+    font-size:30px;
+}
+
+h2{
+    color:#666;
+    margin-bottom:30px;
+}
+
+form{
+    width:100%;
+}
+
+label{
+    display:block;
+    text-align:left;
+    margin-top:15px;
+    margin-bottom:6px;
+    font-size:16px;
+    font-weight:bold;
+    color:#333;
+}
+
+input[type=text],
+input[type=email],
+input[type=password],
+input[type=date],
+input[type=number],
+select{
+    width:100%;
+    padding:12px;
+    border:2px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+    transition:.3s;
+    outline:none;
+}
+
+input[type=text]:focus,
+input[type=email]:focus,
+input[type=password]:focus,
+input[type=date]:focus,
+input[type=number]:focus,
+select:focus{
+    border-color:#7b2cbf;
+    box-shadow:0 0 10px rgba(123,44,191,.3);
+}
+
+input[type=submit]{
+    width:100%;
+    margin-top:30px;
+    padding:15px;
+    background:#4b0082;
+    color:white;
+    border:none;
+    border-radius:10px;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+input[type=submit]:hover{
+    background:#7b2cbf;
+    transform:translateY(-3px);
+}
+
+input[type=submit]:active{
+    transform:scale(.98);
+}
+
+::placeholder{
+    color:#999;
+}
+
+@media(max-width:768px){
+
+.container{
+    width:100%;
+    padding:25px;
+}
+
+h1{
+    font-size:24px;
+}
+
+h2{
+    font-size:18px;
+}
+
+}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <center>
+        <h1>Obafemi Awolowo University,Ile-Ife</h1>
+        <h2>Fill in your Details</h2>
+        <form action="connect.php" method="POST">
+            <label for="name">First Name</label>
+            <input type="text" id="name" name="first_name"><br><br>
+            <label for="name">Middle Name</label>
+            <input type="text" id="name" name="middle_name"><br><br>
+            <label for="name">LastName</label>
+            <input type="text" id="name" name="last_name"><br><br>
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email"><br><br>
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"><br><br>
+            <label>Gender</label>
+
+            <select name="gender">
+
+            <option value="">Select Gender</option>
+
+            <option value="Male">Male</option>
+
+            <option value="Female">Female</option>
+            </select>
+            <label for="birth">Date Of Birth</label>
+            <input type="date" id="birth" name="date_of_birth"><br><br>
+            <label for="fatnam">Father's Name</label>
+            <input type="text" id="fatnam" name="father_name"><br><br>
+            <label for="motnam">Mother's Name</label>
+            <input type="text" id="motnam" name="mother_name"><br><br>
+            <label for="origin">State of origin</label>
+            <input type="text" id="origin" name="state_of_origin"><br><br>
+            <label for="phone">Phone No.</label>
+            <input type="number" id="phone" name="phone"><br><br>
+            <label for="gov">L.E.G.A</label>
+            <input type="text" id="gov" name="lega"><br><br>
+            <label for="sco">U.T.M.E Score</label>
+            <input type="number" id="sco" name="utme_score"><br><br>
+            <input type="submit" name="stmt" id="stmt">
+        </form>
+        <h5>You Are an Admin Login Now<a href="">Admin </a></h5>
+        </center>
+    </div>
+</body>
+</html>
